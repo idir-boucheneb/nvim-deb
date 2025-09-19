@@ -9,11 +9,6 @@ return {
                         extra_args = {
                             "--memory-limit",
                             "2G",
-                            -- "--verbose",
-                            -- "--error-format",
-                            -- "table",
-                            -- "--level",
-                            -- "9",
                         },
                     }),
                 },

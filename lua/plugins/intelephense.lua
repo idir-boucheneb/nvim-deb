@@ -27,6 +27,10 @@ return {
                                     enable = true,
                                 },
                             },
+                            diagnostics = {
+                                unusedSymbols = false,
+                                undefinedMethods = false,
+                            },
                             stubs = {
                                 "apache",
                                 "bcmath",
