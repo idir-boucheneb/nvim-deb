@@ -28,8 +28,10 @@ return {
                                 },
                             },
                             diagnostics = {
+                                -- enable = false,
                                 unusedSymbols = false,
                                 undefinedMethods = false,
+                                typeErrors = false,
                             },
                             stubs = {
                                 "apache",
