@@ -10,7 +10,7 @@ return {
                                 preferPsalmPhpstanPrefixedAnnotations = true,
                             },
                             environment = {
-                                phpVersion = "8.4.2",
+                                phpVersion = "8.5.0",
                             },
                             files = {
                                 maxSize = 5000000,
