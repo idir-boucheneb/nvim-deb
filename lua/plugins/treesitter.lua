@@ -7,6 +7,8 @@ return {
         end,
         opts = {
             ensure_installed = {
+                -- requis par neotest : son sous-processus ignore l'alias ci-dessus
+                "php",
                 "php_only",
                 "phpdoc",
             },
